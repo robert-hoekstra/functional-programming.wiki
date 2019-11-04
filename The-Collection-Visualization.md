@@ -1,9 +1,9 @@
 # Welcome to the functional-programming wiki!
 This wiki will be the main document of this project. Follow every step from concepting to developing.
 
-## Table of Contens
+## Table of Contents
 - [Welcome to the functional-programming wiki!](#welcome-to-the-functional-programming-wiki-)
-  * [Table of Contens](#table-of-contens)
+  * [Table of Contens](#table-of-contents)
   * [Objective](#objective)
   * [Research](#research)
     + [NMVW Collection](#nmvw-collection)
