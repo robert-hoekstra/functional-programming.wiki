@@ -5,12 +5,46 @@ This wiki will be the main document of this project. Follow every step from conc
 CONTENT HERE
 
 ## Objective
+The NMVW wants us to create a digitale (interactive) visualization about their complete collection which they can use for their exposition at the Tropenmuseum in Amsterdam.
+
+Some core requirements:
+* D3 Library
+* Importing Data (SparQL)
+* Modifying Data
+* Show the data in a visualization
+
+Note: Project will be developed within the Google Chrome environment. 
 
 ## Research
+This section of the wiki describes all the research prior to and during the project.
+
+### NMVW Collection
+The collection contains 757968 (as of 4-11-2019) objects that are collected all over the world by the Dutch. This collection has been made public in a digital database in which we can navigate. We can also write specific SparQL queries.
+
+The collection can be filters in different kinds of categories. Such as object type, heritage, but also date.
+I will be focussing mainly on the heritage part was I want to display the data on a map.
+
+We will retrieve, modify and publish the data in an appealing way.
+
+### D3 Package
+I never worked with D3 before. What I do know that it is a JavaScript package which we can use to make nice visualization to display in a browser. The package is to be used with raw data, html and css. 
+
+The developers of the library describes it as such:
+> D3.js is a JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3’s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation.
+
+I will use D3 as a local package installed through NPM.
+`NPM Install D3` does the trick 😉 
+
+### The SparQL Query
+The collection is built within a SparQL environment. It is an environment in which we can call data via queries and manipulate that data trough JSON manipulation.
 
 ## Concept
 
 ## Credits
+Ivo
+Laurens
+Rick
+TroopenMuseum
 
 
 
