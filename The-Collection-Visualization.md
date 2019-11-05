@@ -48,17 +48,6 @@ I will use D3 as a local package installed through NPM.
 ### The SparQL Query
 The collection is built within a SparQL environment. It is an environment in which we can call data via queries and manipulate that data trough JSON manipulation.
 
-## Concept
-The objective is to create a concept with the broad collection of the NMVW and D3.
-
-I want to show the visitors of the museum the amazing numbers/collection that can be found within the whole archive and exhibition.
-
-### The Idea
-I want to map all the numbers on a world map according to regions that the exhibitions consist of. By doing so I want to try to give as much fun information as possible to make the product interesting and fun at the the same time.
-
-
-### Sketches
-Pictures Here
 
 ## Credits
 Ivo
