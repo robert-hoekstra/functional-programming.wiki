@@ -56,8 +56,18 @@ I want to show the visitors of the museum the amazing numbers/collection that ca
 ### The Idea
 I want to map all the numbers on a world map according to regions that the exhibitions consist of. By doing so I want to try to give as much fun information as possible to make the product interesting and fun at the the same time.
 
+I want to make a visualization in which people discover more pictures that can be found at that very moment in one of the available exhibitions.
+
+The visitor can see what 
+
+The collection that can be found at [Collectie](https://collectie.wereldculturen.nl/) has a filter option that lets the visitor search for objects that are part of an exhibition. And can be seen at that very moment. I want to focus on portrait pictures within the complete collection. And display them as a big wall of pictures. These pictures are then grouped in sections. Just like a family wall.
+
+### Moodboard
+[Pinterest Moodboard](https://pin.it/ijrbqyvs5xtlhr)
+
 ### Sketches
-Pictures Here
+
+
 
 
 ## Credits
