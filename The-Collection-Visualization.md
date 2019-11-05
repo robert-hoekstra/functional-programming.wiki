@@ -64,6 +64,7 @@ The collection that can be found at [Collectie](https://collectie.wereldculturen
 
 ### Moodboard
 [Pinterest Moodboard](https://pin.it/ijrbqyvs5xtlhr)
+![Moodboard](https://i.imgur.com/N1cedtZ.jpg)
 
 ### Sketches
 
