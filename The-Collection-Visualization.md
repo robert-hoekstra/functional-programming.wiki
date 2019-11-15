@@ -67,15 +67,23 @@ The collection that can be found at [Collectie](https://collectie.wereldculturen
 ![Moodboard](https://i.imgur.com/N1cedtZ.jpg)
 
 ### Sketches
-
-
-
+![Control Options](https://i.imgur.com/7auIVpq.jpg)
+![Data Flow](https://i.imgur.com/74NhMm9.jpg)
+![Selectors](https://i.imgur.com/Dk0Qxex.jpg)
+![Landing Page](https://i.imgur.com/Q29fwJs.jpg)
+![Audience with exhibition](https://i.imgur.com/fFyZYsZ.jpg)
+![Nested Values](https://i.imgur.com/PNCa8mD.jpg)
+![Nested data in application](https://i.imgur.com/Rf17FNy.jpg)
 
 ## Credits
 Ivo
+
 Laurens
+
 Rick
+
 TroopenMuseum
+
 
 
 
