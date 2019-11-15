@@ -10,6 +10,7 @@
 
 ## Data
 * [SparQL Query](https://github.com/robert-hoekstra/functional-programming/wiki/SparQL-Query)
+* [NMVW Data](https://github.com/robert-hoekstra/functional-programming/wiki/NMVW-Data)
 
 ## Feedback
 * [Feedback](https://github.com/robert-hoekstra/functional-programming/wiki/Feedback)
