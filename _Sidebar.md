@@ -1,20 +1,22 @@
-# Research
+# Table of Contents
+
+## Research
 * [D3.JS](D3js.org)
 
-# Concepting
+## Concepting
 * [The Collection Visualization](https://github.com/robert-hoekstra/functional-programming/wiki/The-Collection-Visualization)
 
-# Application
+## Application
 
-# Data
+## Data
 * [SparQL Query](https://github.com/robert-hoekstra/functional-programming/wiki/SparQL-Query)
 
-# Feedback
+## Feedback
 * [Feedback](https://github.com/robert-hoekstra/functional-programming/wiki/Feedback)
 
-# Learning Journal
+## Learning Journal
 * [Learning Journal](https://github.com/robert-hoekstra/functional-programming/wiki/Learning-Journal)
 
-# Exercises
+## Exercises
 * [Import, Clean, Modify](https://github.com/robert-hoekstra/functional-programming/wiki/Exercise:-Import,-modify-and-clean-data)
 
