@@ -1,7 +1,7 @@
 # Table of Contents
 
 ## Research
-* [D3.JS](D3js.org)
+* [D3.JS](https://D3js.org)
 
 ## Concepting
 * [The Collection Visualization](https://github.com/robert-hoekstra/functional-programming/wiki/The-Collection-Visualization)
