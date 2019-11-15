@@ -1,6 +1,6 @@
 # The SparQL Query
 ## Code
-```
+```sparql
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
     PREFIX dc: <http://purl.org/dc/elements/1.1/>
