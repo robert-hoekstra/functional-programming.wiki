@@ -8,3 +8,5 @@
 
 # Learning Journal
 
+# Exercises
+
