@@ -37,7 +37,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 ```
 The data that's retrieved and parsed trough the json function of d3 is formatted as objects within one array.
-```
+```javascript
 {head: {…}, results: {…}}
 head: {link: Array(0), vars: Array(7)}
 results:
@@ -58,7 +58,7 @@ __proto__: Object
 
 Whereas the variabel gallerij is declared through: 
 
-```
+```javascript
             let gallerij = data.filter(obj => Object.keys(obj)
             .includes("imgLink")
             
@@ -69,7 +69,7 @@ We filter all the data and check if the data contains the imgLink property.
 
 As you can see we get a lot of properties. Some properties were needed to get the right query results. However they are not needed in our application. So we start deleting those properties with the following code:
 
-```
+```javascript
             gallerij.forEach(element =>  {
                 delete element.cho
                 delete element.type
@@ -79,7 +79,7 @@ As you can see we get a lot of properties. Some properties were needed to get th
 ```
 
 So now we have data that looks like this:
-```
+```javascript
 100:
 beschrijving: {type: "literal", xml:lang: "ned", value: "Groepsportret van jongens en meisjes poserend bij een hut"}
 date: {type: "literal", value: 1897}
@@ -95,7 +95,7 @@ However there is one value that differs too much in all the objects. And that is
 So in order to clean the data we need to determine what kind of data we eventually want.
 I choose for the year format. I want to have a 4-digit year as a number value and not a string.
 
-```
+```javascript
 gallerij.forEach(element => {
                  
                  element.date.value = element.date.value
@@ -112,14 +112,14 @@ Why do we use the `toLowerCase()` method? Because we want to remove all occurren
 then we use the replace method to replace some values that are found in the strings which we don't want. So we replace the bit with an empty string.
 
 So now we are left with data that contains some strings that have multiple years and an hyphen symbol.
-```
+```javascript
                  //vervang alle streepjes in de data
                  .replace(/-/g, " ")
 ```
 Now those are gone aswel! We use this format to find all the hyphens in a string instead of just the first one.
 
 So now we need to remove all the excess data. Let's remove all the months that were written in letters:
-```
+```javascript
                  //Vervang alle maanden
                  .replace("januari", "")
                  .replace("februari", "")
@@ -138,7 +138,7 @@ So now we need to remove all the excess data. Let's remove all the months that w
 
 The structure of the data is so random and faul that I choose to only keep the last digits of the string.
 
-```
+```javascript
                 //Verwijder alle witruimte voor en aan het end van de string
                 .trim(" ")
 
@@ -150,7 +150,7 @@ So first we trim the string so we can use the .substr method. We start at the la
 
 And now we make a number from it so that we can use it in D3!
 
-```
+```javascript
                 // String naar nummer
                 element.date.value = parseInt(element.date.value)
 
