@@ -10,6 +10,7 @@
 [SparQL Query](https://github.com/robert-hoekstra/functional-programming/wiki/SparQL-Query)
 
 # Feedback
+[Feedback](https://github.com/robert-hoekstra/functional-programming/wiki/Feedback)
 
 # Learning Journal
 [Learning Journal](https://github.com/robert-hoekstra/functional-programming/wiki/Learning-Journal)
